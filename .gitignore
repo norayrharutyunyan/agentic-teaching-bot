@@ -1,0 +1,10 @@
+.env
+data/
+eval/_tmp/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.gguf
+.DS_Store
